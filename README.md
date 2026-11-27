@@ -5,7 +5,7 @@ I'm a Computer Engineering master's student at **NYU Tandon** (graduating May 20
 **What I work on**
 - **Robotics:** ROS 2 kinematics and control for robot arms, particle filter localization, robot teleoperation
 - **Computer architecture:** MIPS processor and pipeline simulators, virtual memory
-- **Extended reality:** VR training apps in Unity with hand interaction and teleport movement
+- **Extended reality:** VR training apps in Unity with hand interaction, grab-and-slide controls and teleport movement
 
 ## Featured projects
 
