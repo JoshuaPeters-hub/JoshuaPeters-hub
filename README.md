@@ -1,6 +1,6 @@
 # Hi, I'm Uzoma Peters
 
-I'm a Computer Engineering master's student at NYU Tandon (graduating May 2028), also studying for a Master of Computer and Information Technology at the University of Pennsylvania. I build robot software, VR systems and processor simulators, and I have 4 years of experience in product engineering and development, most recently as a technology consultant at KPMG.
+I'm a Computer Engineering master's student at **NYU Tandon** (graduating May 2028), also studying for a Master of Computer and Information Technology at the **University of Pennsylvania**. I build robot software, VR systems and processor simulators, and I have 4 years of experience in product engineering and development, most recently as a technology consultant at KPMG.
 
 **What I work on**
 - **Robotics:** ROS 2 kinematics and control for robot arms, particle filter localization, robot teleoperation
@@ -11,10 +11,10 @@ I'm a Computer Engineering master's student at NYU Tandon (graduating May 2028),
 
 | Project | What it is | Built with |
 |---|---|---|
-| [VR Electric Generator Teardown Lab](https://github.com/JoshuaPeters-hub/Extended-Reality-Engineering-workshop) | A VR lab where engineering students take apart an electric generator by hand and study a labelled exploded view | Unity, C#, XR Interaction Toolkit, Oculus Quest |
-| [MIPS 5-Stage Pipeline Simulator](https://github.com/JoshuaPeters-hub/MIPS-Pipeline-Simulator) | A cycle-accurate pipelined processor with forwarding, load-use stalls and branch handling | C++ |
-| [MIPS Single-Cycle Simulator](https://github.com/JoshuaPeters-hub/MIPS-Simulation) | A single-cycle MIPS processor that runs programs instruction by instruction | C++ |
-| [Two-Level Page Table Simulator](https://github.com/JoshuaPeters-hub/Multi-Level-Page-Table-Simulator) | Virtual-to-physical address translation through a two-level page table | C++ |
+| [VR Electric Generator Teardown Lab](https://github.com/JoshuaPeters-hub/VR-Electric-Generator-Teardown-Lab) | A VR lab where engineering students take apart an electric generator by hand and study a labelled exploded view | Unity, C#, XR Interaction Toolkit, Oculus Quest |
+| [MIPS 5-Stage Pipeline Simulator](https://github.com/JoshuaPeters-hub/MIPS-Pipeline-Simulator) | A cycle-accurate pipelined processor with forwarding, load-use stalls and branch handling (with a lab partner) | C++ |
+| [MIPS Single-Cycle Simulator](https://github.com/JoshuaPeters-hub/MIPS-Single-Cycle-Simulator) | A single-cycle MIPS processor that runs programs instruction by instruction (with a lab partner) | C++ |
+| [Two-Level Page Table Simulator](https://github.com/JoshuaPeters-hub/Multi-Level-Page-Table-Simulator) | Virtual-to-physical address translation through a two-level page table (with a lab partner) | C++ |
 | [Web Projects](https://github.com/JoshuaPeters-hub/Web-Projects) | Front-end sites and apps from 2022 to 2023 | HTML, CSS, JavaScript |
 
 ## Skills
