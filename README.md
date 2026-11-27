@@ -12,6 +12,7 @@ I'm a Computer Engineering master's student at **NYU Tandon** (graduating May 20
 | Project | What it is | Built with |
 |---|---|---|
 | [VR Electric Generator Teardown Lab](https://github.com/JoshuaPeters-hub/VR-Electric-Generator-Teardown-Lab) | A VR lab where engineering students take apart an electric generator by hand and study a labelled exploded view | Unity, C#, XR Interaction Toolkit, Oculus Quest |
+| [VR Live-Sound Mixing Console Simulator](https://github.com/JoshuaPeters-hub/VR-Live-Sound-Mixing-Console-Simulator) | A VR training app where a sound crew practises on a virtual SC48 mixing console: grab faders, mute and solo 8 channels, live level meters | Unity, C#, VR Interaction Framework, Oculus |
 | [MIPS 5-Stage Pipeline Simulator](https://github.com/JoshuaPeters-hub/MIPS-Pipeline-Simulator) | A cycle-accurate pipelined processor with forwarding, load-use stalls and branch handling (with a lab partner) | C++ |
 | [MIPS Single-Cycle Simulator](https://github.com/JoshuaPeters-hub/MIPS-Single-Cycle-Simulator) | A single-cycle MIPS processor that runs programs instruction by instruction (with a lab partner) | C++ |
 | [Two-Level Page Table Simulator](https://github.com/JoshuaPeters-hub/Multi-Level-Page-Table-Simulator) | Virtual-to-physical address translation through a two-level page table (with a lab partner) | C++ |
