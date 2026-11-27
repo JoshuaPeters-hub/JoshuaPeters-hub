@@ -22,7 +22,7 @@ I'm a Computer Engineering master's student at **NYU Tandon** (graduating May 20
 
 - **Languages:** C, C++, C#, Python, Java, JavaScript, MATLAB, SQL
 - **Robotics and hardware:** ROS 2, MuJoCo, Linux, hardware-software integration
-- **XR:** Unity, XR Interaction Toolkit, Meta Oculus
+- **XR:** Unity, XR Interaction Toolkit, VR Interaction Framework, Meta Oculus
 - **Tools:** Git, Claude Code, Jira, Figma
 
 ## Contact
