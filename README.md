@@ -1,6 +1,6 @@
 # Hi, I'm Uzoma Peters
 
-I'm a Computer Engineering master's student at **NYU Tandon** (graduating May 2028), also studying for a Master of Computer and Information Technology at the **University of Pennsylvania**. I build robot software, VR systems and processor simulators, and before graduate school I spent two years as a technology consultant at KPMG.
+I'm a Computer Engineering master's student at NYU Tandon (graduating May 2028), also studying for a Master of Computer and Information Technology at the University of Pennsylvania. I build robot software, VR systems and processor simulators, and I have 4 years of experience in product engineering and development, most recently as a technology consultant at KPMG.
 
 **What I work on**
 - **Robotics:** ROS 2 kinematics and control for robot arms, particle filter localization, robot teleoperation
